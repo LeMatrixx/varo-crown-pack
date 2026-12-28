@@ -1,9 +1,9 @@
 {
-  "tag": "pack-90552fbe",
-  "url": "https://github.com/LeMatrixx/varo-crown-pack/releases/download/pack-90552fbe/netzwerk-pack.zip",
-  "sha1": "90552fbefc9a6cef6427b5ee7c10a4cbc58433af",
+  "tag": "pack-53efbb50",
+  "url": "https://github.com/LeMatrixx/varo-crown-pack/releases/download/pack-53efbb50/netzwerk-pack.zip",
+  "sha1": "53efbb502b4dbd91ed58dd5111ba49ce3d63a1b7",
   "maxCodepoint": "e1be",
   "glyphs": 447,
-  "mirror": "https://raw.githubusercontent.com/LeMatrixx/varo-crown-pack/bcfb9eafbd4373d7770f2bdc069eda77c707571b/netzwerk-pack.zip",
+  "mirror": "https://raw.githubusercontent.com/LeMatrixx/varo-crown-pack/ef7e02375ede301f97bedcf3f0d83e837a51f27d/netzwerk-pack.zip",
   "prefer": "mirror"
 }
